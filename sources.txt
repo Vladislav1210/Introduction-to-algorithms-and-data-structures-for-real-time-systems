@@ -143,6 +143,15 @@ src/ru/mirea/block5/lab24/task03/ICreateDocument.java
 src/ru/mirea/block5/lab24/task03/IDocument.java
 src/ru/mirea/block5/lab24/task03/Main.java
 src/ru/mirea/block5/lab24/task03/TextDocument.java
+src/ru/mirea/block6/lab27/task01/Main.java
+src/ru/mirea/block6/lab27/task01/hashtab.java
+src/ru/mirea/block6/lab27/task02/Main.java
+src/ru/mirea/block6/lab27/task03/Main.java
+src/ru/mirea/block6/lab27/task04/Main.java
+src/ru/mirea/block6/lab28/task01/Main.java
+src/ru/mirea/block6/lab28/task02/Main.java
+src/ru/mirea/block6/lab28/task03/DoubleHashTable.java
+src/ru/mirea/block6/lab28/task03/Main.java
 src/ru/mirea/common/Printable.java
 src/ru/mirea/common/movement/Movable.java
 src/ru/mirea/common/movement/MovableCircle.java
